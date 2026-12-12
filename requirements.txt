@@ -1,0 +1,25 @@
+# LangChain
+langchain
+langchain-core
+langchain-community
+
+# LLM integrations
+langchain-google-genai
+langchain-groq
+
+# Structured output
+pydantic
+
+# User interface
+streamlit
+
+# Environment variables
+python-dotenv
+
+# Document processing
+pypdf
+langchain-text-splitters
+
+# Website content extraction
+beautifulsoup4
+requests
